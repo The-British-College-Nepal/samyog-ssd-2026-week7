@@ -3,10 +3,10 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [██████░░░░░░░░░░░░] Step 1 of 3 (Issue #1 Active)
+Progress: [████████████░░░░░░] Step 2 of 3 (Issue #2 Active)
 ```
 
 ---
 
-## 🎯 Current Assignment: Issue #1 (`EmailStore`)
-Open the **[Issues](../../issues)** tab and follow **Task 1**. Remember to open a **Pull Request** (`fix/issue-1-email-store` $\rightarrow$ `main`) and inspect `Files changed` before merging!
+## 🎉 Issue #1 Closed! Next: Issue #2 (`WordCounter`)
+Sync your local `main` (`git checkout main && git pull origin main`), create `fix/issue-2-word-counter`, and read **Task 2** in the **[Issues](../../issues)** tab!
